@@ -2257,6 +2257,33 @@
             {
                 "lang": "ja",
                 "year": 2026,
+                "month": 12,
+                "authors": "新美 昂正, 稲村 浩, 石田 繁巳",
+                "title": "マイクロバースト通信を基準としたLow-rate DoS通信のパラメータ探索と評価",
+                "in": "情報処理学会研究報告, モバイルコンピューティングと新社会システム研究会",
+                "ALTvol_pp": "vol.2026-MBL-121, no.22",
+                "vol_pp": null,
+                "url": null,
+                "pdf": null,
+                "note": "will appear",
+                "slide": null,
+                "emph": null
+            },
+            {
+                "lang": "ja",
+                "year": 2026,
+                "month": 12,
+                "authors": "井戸 智斗志, 石田 繁巳, 高橋 亮",
+                "title": "[ポスター講演] NFCにおける短パルス間隔符号化に基づくアクセス制御",
+                "in": "超知性ネットワーキングに関する分野横断型研究会（RISING2026）",
+                "url": "https://ken.ieice.org/ken/paper/20261202P2BU/",
+                "pdf": "ido26-ieice_rising",
+                "emph": "優秀ポスター発表賞",
+                "slide": null
+            },
+            {
+                "lang": "ja",
+                "year": 2026,
                 "month": 3,
                 "authors": "石田 繁巳, 松井 威, 金井 貴浩",
                 "title": "機械製品の動作音による半自動検査手法の提案",
