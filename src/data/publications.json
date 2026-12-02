@@ -1567,6 +1567,20 @@
             {
                 "lang": "ja",
                 "year": 2026,
+                "month": 11,
+                "authors": "稲舩 悠斗, 樋口 諒, 稲村 浩, 石田 繁巳",
+                "title": "IoTマルウェアのプロセス強制終了を利用したボットネット形成の抑止",
+                "in": "マルチメディア通信と分散処理ワークショップ（DPSWS2026）",
+                "vol_pp": null,
+                "url": null,
+                "pdf": "inafune26-ipsj_dpsws",
+                "note": null,
+                "slide": null,
+                "emph": null
+            },
+            {
+                "lang": "ja",
+                "year": 2026,
                 "month": 6,
                 "authors": "井戸 智斗志, 石田 繁巳, 稲村 浩",
                 "title": "LLMステガノグラフィの流暢性向上に向けた基礎的検討",
