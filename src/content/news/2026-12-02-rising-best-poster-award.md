@@ -11,4 +11,6 @@ RISING2026におけるM2 井戸の発表「NFCにおける短パルス間隔符�
 
 - 井戸 智斗志, 石田 繁巳, 高橋 亮, “[ポスター講演] NFCにおける短パルス間隔符号化に基づくアクセス制御,” 超知性ネットワーキングに関する分野横断型研究会（RISING2026）, Dec 2026.
 
-![2026-12-02-rising-best-poster-award](2026-12-02-rising-best-poster-award.jpg)
+|  |  |
+| :---: | :---: |
+| ![2026-12-02-rising-best-poster-award](2026-12-02-rising-best-poster-award.jpg) | ![2026-12-02-rising-best-poster-award_certificate](2026-12-02-rising-best-poster-award_certificate.png) |
